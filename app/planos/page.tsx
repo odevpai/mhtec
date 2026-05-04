@@ -5,7 +5,7 @@ import { CTABanner } from "@/components/shared/CTABanner"
 import { CheckCircle } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Planos e Preços | Mahel Studio Tecnologia",
+  title: "Planos e Preços | MH Tecnologia",
   description: "Planos de tecnologia para prestadores de serviço. Setup + mensalidade, sem surpresas.",
 }
 

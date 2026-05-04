@@ -64,7 +64,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row justify-between gap-8">
           <div>
             <Link href="/" className="text-xl font-bold text-zinc-900 dark:text-zinc-100">
-              Mahel<span className="text-violet-600">Studio</span>
+              MH<span className="text-violet-600">Tecnologia</span>
             </Link>
             <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400 max-w-xs">
               Soluções de tecnologia para prestadores de serviço crescerem online.
@@ -110,7 +110,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 pt-6 border-t border-zinc-200 dark:border-zinc-800 text-center text-xs text-zinc-400">
-          © {year} Mahel Studio Tecnologia. Todos os direitos reservados.
+          © {year} MH Tecnologia. Todos os direitos reservados.
         </div>
       </div>
     </footer>

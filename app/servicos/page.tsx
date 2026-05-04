@@ -4,7 +4,7 @@ import { CTABanner } from "@/components/shared/CTABanner"
 import { CheckCircle } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Serviços | Mahel Studio Tecnologia",
+  title: "Serviços | MH Tecnologia",
   description: "Criação de sites, manutenção, consultoria digital e tráfego pago para prestadores de serviço.",
 }
 

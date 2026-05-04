@@ -9,10 +9,10 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] })
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Mahel Studio Tecnologia",
+  title: "MH Tecnologia",
   description: "Consultoria e soluções de tecnologia para prestadores de serviço. Sites profissionais, manutenção, consultoria digital e tráfego pago.",
   openGraph: {
-    title: "Mahel Studio Tecnologia",
+    title: "MH Tecnologia",
     description: "Tecnologia que transforma seu negócio",
     type: "website",
   },

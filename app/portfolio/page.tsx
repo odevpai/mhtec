@@ -4,8 +4,8 @@ import { PortfolioCard } from "@/components/shared/PortfolioCard"
 import { CTABanner } from "@/components/shared/CTABanner"
 
 export const metadata: Metadata = {
-  title: "Portfólio | Mahel Studio Tecnologia",
-  description: "Cases de projetos desenvolvidos pela Mahel Studio Tecnologia.",
+  title: "Portfólio | MH Tecnologia",
+  description: "Cases de projetos desenvolvidos pela MH Tecnologia.",
 }
 
 export default function PortfolioPage() {

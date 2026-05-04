@@ -20,10 +20,10 @@ export async function POST(request: NextRequest) {
   const contactEmail = process.env.CONTACT_EMAIL ?? "contato@mahel-studio.com.br"
 
   const { error } = await resend.emails.send({
-    from: "Mahel Studio <noreply@mahel-studio.com.br>",
+    from: "MH Tecnologia <noreply@mahel-studio.com.br>",
     to: [contactEmail],
     replyTo: email,
-    subject: `[Mahel Studio] Novo contato: ${serviceLabel}`,
+    subject: `[MH Tecnologia] Novo contato: ${serviceLabel}`,
     text: [
       `Nome: ${name}`,
       `E-mail: ${email}`,
